@@ -7,7 +7,7 @@ I build web applications in TypeScript/React, Python, and Node.js—and occasion
 - Full-stack web apps with applied AI workflows (LLM APIs, tool calling, MCP, automated evals)
 - Rebuilding production-tested backend services in FastAPI, NestJS, and PostgreSQL
 
-[LinkedIn](https://linkedin.com/in/mahmoudmamdouh1) · [Email](mailto:mahmoudmamdouhm3@gmail.com)
+[LinkedIn](https://linkedin.com/in/mahmoudmamdouh1) · [Email](mailto:mahmoudmamdouhm3@gmail.com) · [Portfolio](https://mahmoudmamdouh3.github.io/)
 
 <!-- Panel: Portfolio & Links -->
 <p align="center"><a href="https://mahmoudmamdouh3.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/portfolio/slot_01_dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/portfolio/slot_01_light.svg"><img alt="Portfolio Site — mahmoudmamdouh3.github.io" src="./assets/portfolio/slot_01_dark.svg" width="33%"></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/portfolio/slot_02_dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/portfolio/slot_02_light.svg"><img alt="" src="./assets/portfolio/slot_02_dark.svg" width="34%"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/portfolio/slot_03_dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/portfolio/slot_03_light.svg"><img alt="" src="./assets/portfolio/slot_03_dark.svg" width="33%"></picture></p>
