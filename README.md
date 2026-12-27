@@ -9,6 +9,9 @@ I build web applications in TypeScript/React, Python, and Node.js—and occasion
 
 [LinkedIn](https://linkedin.com/in/mahmoudmamdouh1) · [Email](mailto:mahmoudmamdouhm3@gmail.com)
 
+<!-- Panel: Portfolio & Links -->
+<p align="center"><a href="https://mahmoudmamdouh3.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/portfolio/slot_01_dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/portfolio/slot_01_light.svg"><img alt="Portfolio Site — mahmoudmamdouh3.github.io" src="./assets/portfolio/slot_01_dark.svg" width="33%"></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/portfolio/slot_02_dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/portfolio/slot_02_light.svg"><img alt="" src="./assets/portfolio/slot_02_dark.svg" width="34%"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/portfolio/slot_03_dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/portfolio/slot_03_light.svg"><img alt="" src="./assets/portfolio/slot_03_dark.svg" width="33%"></picture></p>
+
 <!-- Panel: LeetCode -->
 <p align="center"><a href="https://github.com/MahmoudMamdouh3/leetcode-javascript"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/leetcode/leetcode_left_dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/leetcode/leetcode_left_light.svg"><img alt="LeetCode Progress — leetcode-javascript repo" src="./assets/leetcode/leetcode_left_dark.svg" width="50%"></picture></a><a href="https://leetcode.com/u/MahmoudMamdouh3"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/leetcode/leetcode_right_dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/leetcode/leetcode_right_light.svg"><img alt="LeetCode Profile — NeetCode 250 Progress" src="./assets/leetcode/leetcode_right_dark.svg" width="50%"></picture></a></p>
 
