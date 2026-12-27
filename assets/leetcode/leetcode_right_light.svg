@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="232" viewBox="0 0 580 232" role="img" aria-label="LeetCode — LeetCode Profile">
+  <defs>
+    <clipPath id="clipR"><path d="M 0,0 L 564,0 Q 580,0 580,16 L 580,216 Q 580,232 564,232 L 0,232 Z"/></clipPath>
+    <style>
+      text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+  <g clip-path="url(#clipR)">
+    <!-- Canvas -->
+    <rect width="580" height="232" fill="#f6f8fa"/>
+    <!-- Header -->
+    <rect x="0" y="0" width="580" height="45" fill="#ffffff"/>
+    <line x1="0" y1="45" x2="580" y2="45" stroke="#d0d7de" stroke-width="1"/>
+    <text x="556" y="27.5" fill="#656d76" font-size="13.5" font-weight="400" text-anchor="end">Click left for repo · right for profile</text>
+
+    <!-- Roadmap Progress Bar -->
+    <text x="34" y="79" fill="#1f2328" font-size="14" font-weight="600">NeetCode 250</text>
+    <text x="546" y="79" fill="#1f2328" font-size="13.5" font-weight="600" text-anchor="end">142 / 250<tspan fill="#656d76" font-weight="400">  (57%)</tspan></text>
+    <rect x="34" y="90" width="512" height="9" rx="4.5" fill="#e6ebf1"/>
+    <rect x="34" y="90" width="290.8" height="9" rx="4.5" fill="#0f766e"/>
+
+    <!-- 3 Clean Summary Stats -->
+    
+  <text x="34.0" y="137" fill="#656d76" font-size="12" font-weight="500">Current streak</text>
+  <text x="34.0" y="159" fill="#1f2328" font-size="15.5" font-weight="700">14 days</text><line x1="190.7" y1="125" x2="190.7" y2="164" stroke="#d8dee4" stroke-width="1"/>
+  <text x="204.7" y="137" fill="#656d76" font-size="12" font-weight="500">Acceptance</text>
+  <text x="204.7" y="159" fill="#1f2328" font-size="15.5" font-weight="700">68.4%</text><line x1="361.3" y1="125" x2="361.3" y2="164" stroke="#d8dee4" stroke-width="1"/>
+  <text x="375.3" y="137" fill="#656d76" font-size="12" font-weight="500">Primary language</text>
+  <text x="375.3" y="159" fill="#1f2328" font-size="15.5" font-weight="700">JavaScript</text>
+
+    <!-- Footer -->
+    <rect x="0" y="185" width="580" height="47" fill="#ffffff"/>
+    <line x1="0" y1="185" x2="580" y2="185" stroke="#d0d7de" stroke-width="1"/>
+    <text x="22" y="214" fill="#1f2328" font-size="15" font-weight="700">LeetCode Profile</text>
+    <g stroke="#656d76" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"><line x1="548.0" y1="213.5" x2="558.0" y2="203.5"/><polyline points="551.8,203.5 558.0,203.5 558.0,209.7"/></g>
+  </g>
+  <path d="M 0,0.5 L 564,0.5 Q 579.5,0.5 579.5,16 L 579.5,216 Q 579.5,231.5 564,231.5 L 0,231.5" fill="none" stroke="#d0d7de" stroke-width="1"/>
+</svg>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="232" viewBox="0 0 580 232" role="img" aria-label="LeetCode — leetcode-javascript">
+  <defs>
+    <clipPath id="clipL"><path d="M 16,0 L 580,0 L 580,232 L 16,232 Q 0,232 0,216 L 0,16 Q 0,0 16,0 Z"/></clipPath>
+    <style>
+      text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+  <g clip-path="url(#clipL)">
+    <!-- Canvas -->
+    <rect width="580" height="232" fill="#0d1117"/>
+    <!-- Header -->
+    <rect x="0" y="0" width="580" height="45" fill="#161b22"/>
+    <line x1="0" y1="45" x2="580" y2="45" stroke="#30363d" stroke-width="1"/>
+    <text x="22" y="28.5" fill="#e6edf3" font-size="16" font-weight="700">LeetCode</text>
+
+    <!-- Progress Donut -->
+    <g transform="translate(96,115.0)">
+      <circle r="46" fill="none" stroke="#21262d" stroke-width="9"/>
+      <circle r="46" fill="none" stroke="#2cbb5d" stroke-width="9" stroke-linecap="round"
+              stroke-dasharray="76.12 289.03" stroke-dashoffset="-0.00" transform="rotate(-90)"/>
+      <circle r="46" fill="none" stroke="#ffc01e" stroke-width="9" stroke-linecap="round"
+              stroke-dasharray="69.18 289.03" stroke-dashoffset="-78.62" transform="rotate(-90)"/>
+      <circle r="46" fill="none" stroke="#ef4743" stroke-width="9" stroke-linecap="round"
+              stroke-dasharray="11.37 289.03" stroke-dashoffset="-150.29" transform="rotate(-90)"/>
+      <text x="0" y="2" fill="#e6edf3" font-size="24" font-weight="700" text-anchor="middle">142</text>
+      <text x="0" y="19" fill="#8b949e" font-size="11.5" font-weight="500" text-anchor="middle">solved</text>
+    </g>
+
+    <!-- Easy / Medium / Hard Bars -->
+    
+  <text x="186" y="73" fill="#2cbb5d" font-size="13" font-weight="600">Easy</text>
+  <text x="542" y="73" fill="#e6edf3" font-size="13" font-weight="600" text-anchor="end">68<tspan fill="#8b949e" font-weight="400"> / 80</tspan></text>
+  <rect x="186" y="80" width="356" height="7" rx="3.5" fill="#21262d"/>
+  <rect x="186" y="80" width="302.6" height="7" rx="3.5" fill="#2cbb5d"/>
+  <text x="186" y="113" fill="#ffc01e" font-size="13" font-weight="600">Medium</text>
+  <text x="542" y="113" fill="#e6edf3" font-size="13" font-weight="600" text-anchor="end">62<tspan fill="#8b949e" font-weight="400"> / 130</tspan></text>
+  <rect x="186" y="120" width="356" height="7" rx="3.5" fill="#21262d"/>
+  <rect x="186" y="120" width="169.8" height="7" rx="3.5" fill="#ffc01e"/>
+  <text x="186" y="153" fill="#ef4743" font-size="13" font-weight="600">Hard</text>
+  <text x="542" y="153" fill="#e6edf3" font-size="13" font-weight="600" text-anchor="end">12<tspan fill="#8b949e" font-weight="400"> / 40</tspan></text>
+  <rect x="186" y="160" width="356" height="7" rx="3.5" fill="#21262d"/>
+  <rect x="186" y="160" width="106.8" height="7" rx="3.5" fill="#ef4743"/>
+
+    <!-- Center Divider on Right Seam -->
+    <line x1="579.5" y1="45" x2="579.5" y2="232" stroke="#262c34" stroke-width="1"/>
+
+    <!-- Footer -->
+    <rect x="0" y="185" width="580" height="47" fill="#161b22"/>
+    <line x1="0" y1="185" x2="580" y2="185" stroke="#30363d" stroke-width="1"/>
+    <line x1="579.5" y1="185" x2="579.5" y2="232" stroke="#262c34" stroke-width="1"/>
+    <text x="22" y="214" fill="#e6edf3" font-size="15" font-weight="700">leetcode-javascript <tspan fill="#8b949e" font-size="14" font-weight="400"> (solutions repo)</tspan></text>
+    <g stroke="#8b949e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"><line x1="548.0" y1="213.5" x2="558.0" y2="203.5"/><polyline points="551.8,203.5 558.0,203.5 558.0,209.7"/></g>
+  </g>
+  <path d="M 580,0.5 L 16,0.5 Q 0.5,0.5 0.5,16 L 0.5,216 Q 0.5,231.5 16,231.5 L 580,231.5" fill="none" stroke="#30363d" stroke-width="1"/>
+</svg>
